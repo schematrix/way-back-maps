@@ -840,3 +840,78 @@ gb-worthing;Worthing;1727932;1;-0.5320;50.7190;-0.2188;50.9169;United Kingdom
 gb-wrexham;Wrexham;1528406;1;-3.1559;52.9477;-2.8268;53.1456;United Kingdom
 gb-yeovil;Yeovil;1047769;1;-2.7891;50.8427;-2.4751;51.0405;United Kingdom
 gb-york;York;1907020;1;-1.2508;53.8587;-0.9146;54.0566;United Kingdom
+fr-aix-en-proven;Aix-en-Provence;3630173;1;5.3133;43.4294;5.5862;43.6272;France
+fr-ajaccio;Ajaccio;946948;1;8.6052;41.8199;8.8711;42.0178;France
+fr-albi;Albi;1933172;1;2.0106;43.8309;2.2854;44.0287;France
+fr-amiens;Amiens;2342331;1;2.1464;49.8011;2.4536;49.9989;France
+fr-angers;Angers;3980356;1;-0.6984;47.3726;-0.4057;47.5705;France
+fr-arles;Arles;1641207;1;4.4935;43.5779;4.7671;43.7757;France
+fr-avignon;Avignon;4247454;1;4.6715;43.8494;4.9463;44.0473;France
+fr-beauvais;Beauvais;1746973;1;1.9312;49.3344;2.2354;49.5323;France
+fr-belfort;Belfort;2792736;1;6.7070;47.5433;7.0007;47.7411;France
+fr-besancon;Besançon;2592660;1;5.8724;47.1499;6.1639;47.3477;France
+fr-beziers;Béziers;3222118;1;3.0780;43.2423;3.3500;43.4401;France
+fr-blois;Blois;2175419;1;1.1824;47.4954;1.4758;47.6932;France
+fr-bordeaux;Bordeaux;7698498;1;-0.7200;44.7423;-0.4410;44.9402;France
+fr-bourges;Bourges;1561069;1;2.2547;46.9844;2.5453;47.1823;France
+fr-brest;Brest;2751074;1;-4.6352;48.2914;-4.3373;48.4892;France
+fr-brive-la-gail;Brive-la-Gaillarde;2273937;1;1.3930;45.0600;1.6735;45.2578;France
+fr-caen;Caen;4000931;1;-0.5105;49.0869;-0.2078;49.2848;France
+fr-calais;Calais;1601997;1;1.6993;50.8530;2.0134;51.0509;France
+fr-cannes;Cannes;3588073;1;6.8763;43.4524;7.1492;43.6503;France
+fr-chalons-en-ch;Châlons-en-Champagne;1044866;1;4.2166;48.8550;4.5179;49.0529;France
+fr-chambery;Chambéry;2776688;1;5.7795;45.4674;6.0621;45.6652;France
+fr-charleville-m;Charleville-Mézières;1681994;1;4.5717;49.6696;4.8780;49.8674;France
+fr-chateauroux;Châteauroux;1448093;1;1.5491;46.7136;1.8382;46.9114;France
+fr-cholet;Cholet;2330299;1;-1.0249;46.9600;-0.7345;47.1579;France
+fr-clermont-ferr;Clermont-Ferrand;3987494;1;2.9450;45.6808;3.2287;45.8786;France
+fr-colmar;Colmar;2192157;1;7.2078;47.9819;7.5039;48.1797;France
+fr-dijon;Dijon;2709575;1;4.8680;47.2145;5.1598;47.4124;France
+fr-dunkerque;Dunkerque;2318596;1;2.2195;50.9355;2.5341;51.1333;France
+fr-evreux;Évreux;1501544;1;1.0000;48.9252;1.3017;49.1231;France
+fr-frejus;Fréjus;2325159;1;6.5993;43.3343;6.8718;43.5322;France
+fr-grenoble;Grenoble;3919759;1;5.5745;45.0798;5.8551;45.2776;France
+fr-hyeres;Hyères;2874696;1;5.9930;43.0215;6.2641;43.2193;France
+fr-la-roche-sur;La Roche-sur-Yon;2409750;1;-1.5717;46.5708;-1.2834;46.7687;France
+fr-la-rochelle;La Rochelle;2578619;1;-1.2950;46.0642;-1.0094;46.2620;France
+fr-laval;Laval;1793416;1;-0.9182;47.9735;-0.6221;48.1714;France
+fr-le-havre;Le Havre;2411587;1;-0.0444;49.3945;0.2601;49.5924;France
+fr-le-mans;Le Mans;3733237;1;0.0547;47.9032;0.3504;48.1010;France
+fr-lille;Lille;8326640;1;2.8992;50.5350;3.2111;50.7328;France
+fr-limoges;Limoges;2891332;1;1.1056;45.7347;1.3896;45.9325;France
+fr-lorient;Lorient;2805178;1;-3.5189;47.6492;-3.2247;47.8471;France
+fr-lyon;Lyon;10111706;1;4.6546;45.6142;5.0412;45.8840;France
+fr-marseille;Marseille;10956864;1;5.1340;43.1171;5.6282;43.4768;France
+fr-meaux;Meaux;2372113;1;2.7282;48.8612;3.0295;49.0591;France
+fr-metz;Metz;2857696;1;6.0215;49.0202;6.3238;49.2180;France
+fr-montauban;Montauban;1992768;1;1.2166;43.9187;1.4918;44.1165;France
+fr-montpellier;Montpellier;5373424;1;3.7397;43.5120;4.0130;43.7099;France
+fr-mulhouse;Mulhouse;3658470;1;7.1815;47.6531;7.4758;47.8510;France
+fr-nancy;Nancy;3160956;1;6.0351;48.5855;6.3348;48.7833;France
+fr-nantes;Nantes;8524867;1;-1.7520;47.0824;-1.3548;47.3521;France
+fr-narbonne;Narbonne;2162711;1;2.8657;43.0850;3.1371;43.2829;France
+fr-nice;Nice;5099203;1;7.0795;43.5682;7.4527;43.8380;France
+fr-nimes;Nîmes;2700351;1;4.2207;43.7377;4.4950;43.9356;France
+fr-niort;Niort;2427950;1;-0.6020;46.2242;-0.3155;46.4221;France
+fr-orleans;Orléans;3355771;1;1.7565;47.8036;2.0516;48.0014;France
+fr-paris;Paris;42191873;3;1.9935;48.6196;2.7041;49.0872;France
+fr-pau;Pau;3072584;1;-0.4918;43.2122;-0.2199;43.4101;France
+fr-perpignan;Perpignan;4080093;1;2.7608;42.5987;3.0300;42.7966;France
+fr-poitiers;Poitiers;2663907;1;0.1996;46.4837;0.4874;46.6815;France
+fr-quimper;Quimper;2510698;1;-4.2458;47.8970;-3.9501;48.0949;France
+fr-reims;Reims;2452636;1;3.8769;49.1663;4.1801;49.3642;France
+fr-rennes;Rennes;4222061;1;-1.8225;48.0122;-1.5262;48.2100;France
+fr-rouen;Rouen;4070115;1;0.9472;49.3442;1.2515;49.5421;France
+fr-saint-brieuc;Saint-Brieuc;2258318;1;-2.9177;48.4162;-2.6190;48.6141;France
+fr-saint-etienne;Saint-Étienne;3731825;1;4.2490;45.3350;4.5310;45.5328;France
+fr-saint-malo;Saint-Malo;2115793;1;-2.1585;48.5485;-1.8590;48.7463;France
+fr-saint-nazaire;Saint-Nazaire;2463177;1;-2.3637;47.1761;-2.0721;47.3740;France
+fr-saint-quentin;Saint-Quentin;1668148;1;3.1342;49.7500;3.4410;49.9478;France
+fr-strasbourg;Strasbourg;4056509;1;7.5960;48.4850;7.8951;48.6828;France
+fr-tarbes;Tarbes;2841993;1;-0.0644;43.1351;0.2072;43.3330;France
+fr-toulon;Toulon;4301935;1;5.7928;43.0255;6.0639;43.2233;France
+fr-toulouse;Toulouse;9581514;1;1.2574;43.4694;1.6300;43.7392;France
+fr-tours;Tours;4398199;1;0.5579;47.2959;0.8501;47.4938;France
+fr-troyes;Troyes;1898892;1;3.9365;48.2018;4.2339;48.3997;France
+fr-valence;Valence;2778394;1;4.7698;44.8267;5.0493;45.0245;France
+fr-vannes;Vannes;2745097;1;-2.9089;47.5580;-2.6152;47.7558;France
