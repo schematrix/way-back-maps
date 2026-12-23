@@ -236,3 +236,12 @@ pt-monsanto;Monsanto;530631;1;-8.8399;39.3631;-8.5837;39.5610;Portugal
 pt-porto;Porto;4135726;1;-8.7423;41.0496;-8.4796;41.2474;Portugal
 pt-setubal;Setúbal;1081211;1;-9.0146;38.4255;-8.7618;38.6233;Portugal
 pt-viseu;Viseu;1139100;1;-8.0395;40.5627;-7.7786;40.7606;Portugal
+sk-banska-bystri;Banská Bystrica;1551053;1;18.9993;48.6405;19.2993;48.8384;Slovakia
+sk-bratislava;Bratislava;3625608;1;16.9046;48.0133;17.3089;48.2831;Slovakia
+sk-kosice;Košice;2495930;1;21.1081;48.6155;21.4079;48.8133;Slovakia
+sk-martin;Martin;1241773;1;18.7730;48.9676;19.0750;49.1654;Slovakia
+sk-nitra;Nitra;1211260;1;17.9358;48.2087;18.2333;48.4066;Slovakia
+sk-presov;Prešov;1690832;1;21.0847;48.9003;21.3863;49.0982;Slovakia
+sk-trencin;Trenčín;1641235;1;17.8939;48.7956;18.1948;48.9934;Slovakia
+sk-trnava;Trnava;1322439;1;17.4371;48.2788;17.7350;48.4767;Slovakia
+sk-zilina;Žilina;2005459;1;18.5879;49.1242;18.8909;49.3221;Slovakia
