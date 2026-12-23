@@ -437,3 +437,76 @@ de-worms;Worms;2710059;1;8.2064;49.5339;8.5119;49.7317;Germany
 de-wuppertal;Wuppertal;10744020;1;6.9326;51.1214;7.3637;51.3912;Germany
 de-wurzburg;Würzburg;2322260;1;9.7980;49.6950;10.1044;49.8928;Germany
 de-zwickau;Zwickau;2165860;1;12.3321;50.6283;12.6447;50.8262;Germany
+pl-bechatow;Bełchatów;957978;1;19.1983;51.2699;19.5152;51.4678;Poland
+pl-biaa-podlaska;Biała Podlaska;832589;1;22.9557;51.9335;23.2773;52.1313;Poland
+pl-biaystok;Białystok;2175418;1;22.9994;53.0344;23.3292;53.2323;Poland
+pl-bielsko-biaa;Bielsko-Biała;3236928;1;18.8935;49.7235;19.2002;49.9214;Poland
+pl-bydgoszcz;Bydgoszcz;3143788;1;17.7828;52.9886;18.2324;53.2584;Poland
+pl-chem;Chełm;783674;1;23.3139;51.0442;23.6293;51.2420;Poland
+pl-czestochowa;Częstochowa;2129542;1;18.9676;50.6975;19.2806;50.8954;Poland
+pl-dabrowa-gorni;Dąbrowa Górnicza;4096053;1;19.0498;50.2350;19.3598;50.4329;Poland
+pl-ek;Ełk;933075;1;22.1971;53.7293;22.5323;53.9272;Poland
+pl-elblag;Elbląg;1457008;1;19.2399;54.0533;19.5778;54.2511;Poland
+pl-gdansk;Gdańsk;4267930;1;18.4177;54.2174;18.8806;54.4872;Poland
+pl-gdynia;Gdynia;2844011;1;18.3615;54.4200;18.7023;54.6178;Poland
+pl-gliwice;Gliwice;3050834;1;18.5217;50.1987;18.8314;50.3965;Poland
+pl-gniezno;Gniezno;926001;1;17.4200;52.4359;17.7452;52.6337;Poland
+pl-gogow;Głogów;904059;1;15.9250;51.5647;16.2440;51.7625;Poland
+pl-gorzow-wielko;Gorzów Wielkopolski;1639683;1;15.0617;52.6348;15.3884;52.8326;Poland
+pl-grudziadz;Grudziądz;1128512;1;18.5874;53.3852;18.9199;53.5830;Poland
+pl-inowrocaw;Inowrocław;1061276;1;18.1003;52.6999;18.4275;52.8978;Poland
+pl-jastrzebie-zd;Jastrzębie-Zdrój;2740488;1;18.4210;49.8565;18.7285;50.0543;Poland
+pl-jaworzno;Jaworzno;3405582;1;19.1204;50.1064;19.4295;50.3042;Poland
+pl-jelenia-gora;Jelenia Góra;1546520;1;15.5721;50.8008;15.8858;50.9987;Poland
+pl-kalisz;Kalisz;1288671;1;17.9312;51.6622;18.2508;51.8600;Poland
+pl-katowice;Katowice;6080626;1;18.8670;50.1608;19.1765;50.3586;Poland
+pl-kedzierzyn-ko;Kędzierzyn-Koźle;1058537;1;18.0710;50.2509;18.3811;50.4488;Poland
+pl-kielce;Kielce;2954711;1;20.4708;50.7714;20.7843;50.9693;Poland
+pl-konin;Konin;1385994;1;18.0897;52.1245;18.4127;52.3223;Poland
+pl-koszalin;Koszalin;1041373;1;16.0031;54.0955;16.3413;54.2933;Poland
+pl-krakow;Kraków;9903000;1;19.6564;49.8816;20.2167;50.2413;Poland
+pl-legnica;Legnica;1087161;1;16.0040;51.1111;16.3198;51.3090;Poland
+pl-leszno;Leszno;1171703;1;16.4148;51.7414;16.7350;51.9393;Poland
+pl-lubin;Lubin;865138;1;16.0429;51.3020;16.3601;51.4998;Poland
+pl-lublin;Lublin;3700233;1;22.3546;51.1157;22.7856;51.3855;Poland
+pl-mielec;Mielec;1374810;1;21.2691;50.1882;21.5787;50.3860;Poland
+pl-nowy-sacz;Nowy Sącz;1941780;1;20.5444;49.5228;20.8497;49.7207;Poland
+pl-odz;Łódź;5935360;1;19.2560;51.6357;19.6919;51.9055;Poland
+pl-olsztyn;Olsztyn;1353095;1;20.3253;53.6848;20.6601;53.8827;Poland
+pl-omza;Łomża;940356;1;21.8943;53.0791;22.2244;53.2770;Poland
+pl-opole;Opole;1616637;1;17.7700;50.5723;18.0821;50.7701;Poland
+pl-ostroeka;Ostrołęka;960917;1;21.4110;52.9873;21.7404;53.1851;Poland
+pl-ostrow-wielko;Ostrów Wielkopolski;1154131;1;17.6474;51.5561;17.9663;51.7539;Poland
+pl-ostrowiec-swi;Ostrowiec Świętokrzyski;1256418;1;21.2283;50.8304;21.5422;51.0283;Poland
+pl-pia;Piła;804349;1;16.5729;53.0525;16.9028;53.2504;Poland
+pl-piotrkow-tryb;Piotrków Trybunalski;1140730;1;19.5446;51.3065;19.8618;51.5044;Poland
+pl-pock;Płock;1270093;1;19.5437;52.4479;19.8690;52.6457;Poland
+pl-poznan;Poznań;5678764;1;16.7088;52.2720;17.1510;52.5418;Poland
+pl-przemysl;Przemyśl;1355601;1;22.6141;49.6861;22.9205;49.8839;Poland
+pl-raciborz;Racibórz;1435265;1;18.0651;49.9930;18.3735;50.1909;Poland
+pl-radom;Radom;3056992;1;20.9886;51.3036;21.3057;51.5015;Poland
+pl-ruda-slaska;Ruda Śląska;5524901;1;18.7016;50.1595;19.0110;50.3573;Poland
+pl-rybnik;Rybnik;3015135;1;18.3876;49.9982;18.6960;50.1961;Poland
+pl-rzeszow;Rzeszów;3057903;1;21.8450;49.9424;22.1530;50.1402;Poland
+pl-siedlce;Siedlce;1228650;1;22.1288;52.0688;22.4513;52.2666;Poland
+pl-stalowa-wola;Stalowa Wola;1546611;1;21.8975;50.4839;22.2091;50.6818;Poland
+pl-starachowice;Starachowice;1564078;1;20.9139;50.9385;21.2286;51.1363;Poland
+pl-stargard;Stargard;667026;1;14.8842;53.2378;15.2156;53.4356;Poland
+pl-supsk;Słupsk;1290210;1;16.8585;54.3651;17.1989;54.5630;Poland
+pl-suwaki;Suwałki;949411;1;22.7621;54.0128;23.0996;54.2107;Poland
+pl-swidnica;Świdnica;1688801;1;16.3319;50.7449;16.6452;50.9427;Poland
+pl-szczecin;Szczecin;3281594;1;14.3266;53.2940;14.7794;53.5638;Poland
+pl-tarnobrzeg;Tarnobrzeg;1452160;1;21.5236;50.4741;21.8351;50.6720;Poland
+pl-tarnow;Tarnów;2435039;1;20.8330;49.9149;21.1409;50.1127;Poland
+pl-tarnowskie-go;Tarnowskie Góry;2335464;1;18.7061;50.3466;19.0168;50.5444;Poland
+pl-tczew;Tczew;812159;1;18.6092;53.9935;18.9465;54.1913;Poland
+pl-tomaszow-mazo;Tomaszów Mazowiecki;1132739;1;19.8495;51.4324;20.1676;51.6302;Poland
+pl-torun;Toruń;2813693;1;18.4337;52.9148;18.7626;53.1127;Poland
+pl-tychy;Tychy;2911456;1;18.8121;50.0382;19.1207;50.2361;Poland
+pl-wabrzych;Wałbrzych;1653905;1;16.1279;50.6725;16.4407;50.8703;Poland
+pl-warszawa;Warszawa;16671543;1;20.7181;52.0499;21.3054;52.4096;Poland
+pl-wocawek;Włocławek;1184103;1;18.9048;52.5492;19.2308;52.7471;Poland
+pl-wrocaw;Wrocław;6023528;1;16.8152;50.9680;17.2449;51.2378;Poland
+pl-zamosc;Zamość;1044507;1;23.0957;50.6242;23.4082;50.8221;Poland
+pl-zawiercie;Zawiercie;1445985;1;19.2613;50.3887;19.5723;50.5866;Poland
+pl-zielona-gora;Zielona Góra;1521081;1;15.3460;51.8366;15.6669;52.0344;Poland
