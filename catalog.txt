@@ -715,3 +715,128 @@ fi-seinajoki;Seinäjoki;947892;1;22.6119;62.6955;23.0446;62.8934;Finland
 fi-tampere;Tampere;2773848;1;23.5798;61.4002;23.9944;61.5980;Finland
 fi-turku;Turku;2945760;1;22.0681;60.3526;22.4693;60.5504;Finland
 fi-vaasa;Vaasa;1510694;1;21.3972;62.9971;21.8344;63.1949;Finland
+gb-aberdeen;Aberdeen;1826096;1;-2.2805;57.0448;-1.9158;57.2426;United Kingdom
+gb-ashford;Ashford;1647270;1;0.7161;51.0476;1.0314;51.2454;United Kingdom
+gb-aylesbury;Aylesbury;1737852;1;-0.9746;51.7177;-0.6546;51.9156;United Kingdom
+gb-bangor;Bangor;1920920;1;-5.8390;54.5619;-5.4970;54.7597;United Kingdom
+gb-barnsley;Barnsley;2653568;1;-1.6498;53.4511;-1.3168;53.6489;United Kingdom
+gb-barrow-in-fur;Barrow-in-Furness;708490;1;-3.3963;54.0120;-3.0588;54.2099;United Kingdom
+gb-basildon;Basildon;2276400;1;0.2987;51.4695;0.6170;51.6674;United Kingdom
+gb-basingstoke;Basingstoke;1632084;1;-1.2452;51.1636;-0.9290;51.3614;United Kingdom
+gb-bath;Bath;3102549;1;-2.5202;51.2762;-2.2032;51.4740;United Kingdom
+gb-bedford;Bedford;1378199;1;-0.6275;52.0357;-0.3052;52.2335;United Kingdom
+gb-belfast;Belfast;5089254;1;-6.1583;54.4619;-5.6926;54.7317;United Kingdom
+gb-birmingham;Birmingham;13653812;1;-2.1952;52.3016;-1.6045;52.6613;United Kingdom
+gb-blackpool;Blackpool;1269287;1;-3.2176;53.7177;-2.8824;53.9156;United Kingdom
+gb-bognor-regis;Bognor Regis;1284692;1;-0.8362;50.6831;-0.5233;50.8810;United Kingdom
+gb-bournemouth;Bournemouth;2891380;1;-2.0357;50.6216;-1.7233;50.8194;United Kingdom
+gb-bracknell;Bracknell;3310775;1;-0.9091;51.3147;-0.5919;51.5126;United Kingdom
+gb-braintree;Braintree;1104314;1;0.3927;51.7793;0.7132;51.9771;United Kingdom
+gb-brighton;Brighton;2307849;1;-0.2961;50.7295;0.0171;50.9273;United Kingdom
+gb-bristol;Bristol;7365069;1;-2.8131;51.3203;-2.3802;51.5901;United Kingdom
+gb-buckley;Buckley;2372944;1;-3.2483;53.0677;-2.9183;53.2656;United Kingdom
+gb-burnley;Burnley;1948927;1;-2.4008;53.7011;-2.0658;53.8989;United Kingdom
+gb-burton-upon-t;Burton upon Trent;1767261;1;-1.8063;52.7084;-1.4790;52.9062;United Kingdom
+gb-cambridge;Cambridge;2145566;1;-0.0447;52.1011;0.2781;52.2989;United Kingdom
+gb-cannock;Cannock;3520603;1;-2.1941;52.5915;-1.8676;52.7894;United Kingdom
+gb-canterbury;Canterbury;1745557;1;0.9218;51.1801;1.2381;51.3780;United Kingdom
+gb-cardiff;Cardiff;5187585;1;-3.3966;51.3451;-2.9634;51.6149;United Kingdom
+gb-carlisle;Carlisle;752007;1;-3.1102;54.7962;-2.7662;54.9940;United Kingdom
+gb-chelmsford;Chelmsford;1717065;1;0.3098;51.6368;0.6293;51.8347;United Kingdom
+gb-cheltenham;Cheltenham;2227815;1;-2.2400;51.8011;-1.9194;51.9990;United Kingdom
+gb-chester;Chester;3013386;1;-3.0570;53.0916;-2.7268;53.2894;United Kingdom
+gb-clacton-on-se;Clacton-on-Sea;1269465;1;0.9960;51.6907;1.3159;51.8886;United Kingdom
+gb-colchester;Colchester;1860710;1;0.7439;51.7903;1.0645;51.9881;United Kingdom
+gb-corby;Corby;1532272;1;-0.8519;52.3974;-0.5269;52.5953;United Kingdom
+gb-coventry;Coventry;5125713;1;-1.7333;52.2717;-1.2911;52.5415;United Kingdom
+gb-craigavon;Craigavon;1286435;1;-6.5571;54.3482;-6.2169;54.5460;United Kingdom
+gb-crawley;Crawley;3666372;1;-0.3407;51.0141;-0.0255;51.2120;United Kingdom
+gb-crewe;Crewe;1906847;1;-2.6064;52.9989;-2.2769;53.1968;United Kingdom
+gb-cumbernauld;Cumbernauld;2324255;1;-4.1672;55.8479;-3.8139;56.0458;United Kingdom
+gb-darlington;Darlington;817401;1;-1.7208;54.4254;-1.3799;54.6232;United Kingdom
+gb-derby;Derby;2804915;1;-1.6407;52.8238;-1.3126;53.0217;United Kingdom
+gb-doncaster;Doncaster;1381161;1;-1.2976;53.4239;-0.9648;53.6218;United Kingdom
+gb-dundee;Dundee;1629709;1;-3.1540;56.3702;-2.7958;56.5681;United Kingdom
+gb-dunfermline;Dunfermline;1822647;1;-3.6361;55.9726;-3.2816;56.1705;United Kingdom
+gb-eastbourne;Eastbourne;1129796;1;0.1281;50.6698;0.4409;50.8676;United Kingdom
+gb-edinburgh;Edinburgh;5706825;1;-3.4374;55.8172;-2.9556;56.0870;United Kingdom
+gb-exeter;Exeter;2307771;1;-3.6838;50.6247;-3.3713;50.8225;United Kingdom
+gb-farnborough;Farnborough;3303001;1;-0.9138;51.1953;-0.5975;51.3932;United Kingdom
+gb-folkestone;Folkestone;1116254;1;1.0099;50.9828;1.3248;51.1806;United Kingdom
+gb-gillingham;Gillingham;1873970;1;0.3901;51.2902;0.7071;51.4881;United Kingdom
+gb-glasgow;Glasgow;7613797;1;-4.4980;55.7303;-4.0172;56.0000;United Kingdom
+gb-gloucester;Gloucester;2348739;1;-2.4033;51.7668;-2.0829;51.9646;United Kingdom
+gb-gravesend;Gravesend;3095445;1;0.2124;51.3431;0.5298;51.5410;United Kingdom
+gb-great-yarmout;Great Yarmouth;834347;1;1.5676;52.5094;1.7627;52.7072;United Kingdom
+gb-grimsby;Grimsby;1443863;1;-0.2421;53.4665;0.0910;53.6643;United Kingdom
+gb-harrogate;Harrogate;1639613;1;-1.7056;53.8919;-1.3690;54.0897;United Kingdom
+gb-hartlepool;Hartlepool;1211963;1;-1.3814;54.5866;-1.0392;54.7845;United Kingdom
+gb-hastings;Hastings;1712365;1;0.4234;50.7568;0.7368;50.9546;United Kingdom
+gb-hereford;Hereford;918744;1;-2.8757;51.9579;-2.5539;52.1558;United Kingdom
+gb-high-peak;High Peak;1249559;1;-2.0111;53.2690;-1.6796;53.4669;United Kingdom
+gb-high-wycombe;High Wycombe;2503285;1;-0.9087;51.5301;-0.5900;51.7280;United Kingdom
+gb-huddersfield;Huddersfield;3176623;1;-1.9511;53.5501;-1.6173;53.7480;United Kingdom
+gb-ipswich;Ipswich;2499601;1;0.9946;51.9602;1.3163;52.1581;United Kingdom
+gb-keighley;Keighley;2296179;1;-2.0744;53.7690;-1.7389;53.9668;United Kingdom
+gb-kidderminster;Kidderminster;1890012;1;-2.4121;52.2893;-2.0879;52.4871;United Kingdom
+gb-kingston-upon;Kingston upon Hull;2589326;1;-0.5633;53.6097;-0.1072;53.8795;United Kingdom
+gb-kirkcaldy;Kirkcaldy;1332957;1;-3.3374;56.0179;-2.9826;56.2158;United Kingdom
+gb-leeds;Leeds;7731259;1;-1.7762;53.6616;-1.3195;53.9314;United Kingdom
+gb-leicester;Leicester;3071054;1;-1.3540;52.5037;-0.9094;52.7735;United Kingdom
+gb-lincoln;Lincoln;968316;1;-0.7032;53.1279;-0.3727;53.3258;United Kingdom
+gb-liverpool;Liverpool;6633154;1;-3.2042;53.2757;-2.7516;53.5455;United Kingdom
+gb-livingston;Livingston;2313114;1;-3.6991;55.8040;-3.3462;56.0018;United Kingdom
+gb-london;London;40361025;3;-0.6170;51.2028;0.3655;51.8143;United Kingdom
+gb-londonderry-c;Londonderry County Borough;954220;1;-7.4816;54.8983;-7.1367;55.0961;United Kingdom
+gb-lowestoft;Lowestoft;790843;1;1.5893;52.3763;1.7627;52.5742;United Kingdom
+gb-luton;Luton;2398764;1;-0.5777;51.7807;-0.2572;51.9786;United Kingdom
+gb-macclesfield;Macclesfield;2148723;1;-2.2910;53.1613;-1.9603;53.3592;United Kingdom
+gb-maidenhead;Maidenhead;2935938;1;-0.8788;51.4239;-0.5609;51.6217;United Kingdom
+gb-maidstone;Maidstone;1925361;1;0.3586;51.1677;0.6748;51.3656;United Kingdom
+gb-manchester;Manchester;9533846;1;-2.4641;53.3461;-2.0108;53.6158;United Kingdom
+gb-mansfield;Mansfield;1902226;1;-1.3649;53.0344;-1.0351;53.2323;United Kingdom
+gb-mendip;Mendip;1404585;1;-2.7846;51.1383;-2.4686;51.3361;United Kingdom
+gb-middlesbrough;Middlesbrough;1566953;1;-1.4055;54.4773;-1.0642;54.6752;United Kingdom
+gb-milton-keynes;Milton Keynes;1853833;1;-0.9167;51.9428;-0.5950;52.1406;United Kingdom
+gb-morecambe;Morecambe;1308307;1;-3.0297;53.9694;-2.6925;54.1673;United Kingdom
+gb-newcastle-upo;Newcastle upon Tyne;6491757;1;-1.8490;54.8384;-1.3789;55.1082;United Kingdom
+gb-northampton;Northampton;1807993;1;-1.0449;52.1511;-0.7218;52.3489;United Kingdom
+gb-norwich;Norwich;2575352;1;1.1354;52.5289;1.4613;52.7268;United Kingdom
+gb-nottingham;Nottingham;6417459;1;-1.3744;52.8187;-0.9266;53.0885;United Kingdom
+gb-oxford;Oxford;2277706;1;-1.4158;51.6533;-1.0962;51.8511;United Kingdom
+gb-paignton;Paignton;1752623;1;-3.7232;50.3367;-3.4126;50.5346;United Kingdom
+gb-peterborough;Peterborough;1496213;1;-0.4105;52.4747;-0.0850;52.6726;United Kingdom
+gb-plymouth;Plymouth;1953588;1;-4.2981;50.2726;-3.9880;50.4705;United Kingdom
+gb-portsmouth;Portsmouth;2469823;1;-1.2478;50.7001;-0.9347;50.8979;United Kingdom
+gb-preston;Preston;3564340;1;-2.9327;53.6279;-2.4763;53.8977;United Kingdom
+gb-reading;Reading;3603715;1;-1.1876;51.3214;-0.7546;51.5911;United Kingdom
+gb-rhondda;Rhondda;2014210;1;-3.6083;51.5600;-3.2894;51.7579;United Kingdom
+gb-rochdale;Rochdale;4073191;1;-2.3220;53.5187;-1.9884;53.7166;United Kingdom
+gb-royal-tunbrid;Royal Tunbridge Wells;1395273;1;0.1049;51.0343;0.4202;51.2321;United Kingdom
+gb-rugby;Rugby;1429048;1;-1.4262;52.2720;-1.1021;52.4698;United Kingdom
+gb-runcorn;Runcorn;4032037;1;-2.8969;53.2428;-2.5656;53.4407;United Kingdom
+gb-saint-peters;Saint Peters;649021;1;1.2582;51.2677;1.5751;51.4656;United Kingdom
+gb-scarborough;Scarborough;807978;1;-0.5739;54.1807;-0.2350;54.3786;United Kingdom
+gb-scunthorpe;Scunthorpe;914525;1;-0.8210;53.4801;-0.4878;53.6780;United Kingdom
+gb-sheffield;Sheffield;6099578;1;-1.6921;53.2481;-1.2397;53.5179;United Kingdom
+gb-shrewsbury;Shrewsbury;1438067;1;-2.9154;52.6112;-2.5888;52.8090;United Kingdom
+gb-sittingbourne;Sittingbourne;1797605;1;0.5745;51.2424;0.8912;51.4402;United Kingdom
+gb-southampton;Southampton;4784346;1;-1.5611;50.8050;-1.2474;51.0029;United Kingdom
+gb-southend-on-s;Southend-on-Sea;1186717;1;0.5553;51.4389;0.8734;51.6367;United Kingdom
+gb-southport;Southport;972847;1;-3.1770;53.5469;-2.8432;53.7447;United Kingdom
+gb-st-helens;St Helens;4136903;1;-2.8994;53.3511;-2.5672;53.5489;United Kingdom
+gb-stafford;Stafford;1463783;1;-2.2800;52.7063;-1.9527;52.9041;United Kingdom
+gb-stevenage;Stevenage;2978103;1;-0.3629;51.8033;-0.0422;52.0012;United Kingdom
+gb-stoke;Stoke;2403811;1;-2.3498;52.9052;-2.0210;53.1031;United Kingdom
+gb-stroud;Stroud;2097618;1;-2.3598;51.6511;-2.0402;51.8489;United Kingdom
+gb-swansea;Swansea;2225589;1;-4.1605;51.4859;-3.7260;51.7557;United Kingdom
+gb-swindon;Swindon;3062585;1;-1.9403;51.4590;-1.6221;51.6569;United Kingdom
+gb-taunton;Taunton;2270782;1;-3.2602;50.9160;-2.9457;51.1139;United Kingdom
+gb-telford;Telford;1257263;1;-2.6124;52.5777;-2.2861;52.7755;United Kingdom
+gb-wellingboroug;Wellingborough;1832357;1;-0.8562;52.2038;-0.5327;52.4017;United Kingdom
+gb-weymouth;Weymouth;817351;1;-2.6158;50.5156;-2.3040;50.7134;United Kingdom
+gb-worcester;Worcester;2000251;1;-2.3814;52.0904;-2.0587;52.2883;United Kingdom
+gb-worthing;Worthing;1727932;1;-0.5320;50.7190;-0.2188;50.9169;United Kingdom
+gb-wrexham;Wrexham;1528406;1;-3.1559;52.9477;-2.8268;53.1456;United Kingdom
+gb-yeovil;Yeovil;1047769;1;-2.7891;50.8427;-2.4751;51.0405;United Kingdom
+gb-york;York;1907020;1;-1.2508;53.8587;-0.9146;54.0566;United Kingdom
