@@ -307,3 +307,133 @@ se-umea;Umeå;888562;1;20.0354;63.7295;20.4840;63.9273;Sweden
 se-uppsala;Uppsala;1425637;1;17.4419;59.7599;17.8359;59.9577;Sweden
 se-vasteras;Västerås;987495;1;16.3572;59.5172;16.7483;59.7151;Sweden
 se-vaxjo;Växjö;858345;1;14.6280;56.7787;14.9901;56.9766;Sweden
+de-aachen;Aachen;4303336;1;5.9270;50.6777;6.2399;50.8756;Germany
+de-aalen;Aalen;1978996;1;9.9430;48.7388;10.2436;48.9367;Germany
+de-arnsberg;Arnsberg;2201582;1;7.9248;51.2844;8.2418;51.4823;Germany
+de-aschaffenburg;Aschaffenburg;2959686;1;8.9983;49.8781;9.3060;50.0760;Germany
+de-augsburg;Augsburg;5278727;1;10.6955;48.2366;11.1016;48.5064;Germany
+de-baden-baden;Baden-Baden;2821632;1;8.0897;48.6617;8.3898;48.8595;Germany
+de-bamberg;Bamberg;2506888;1;10.7471;49.7998;11.0542;49.9977;Germany
+de-bayreuth;Bayreuth;1822440;1;11.4252;49.8489;11.7327;50.0467;Germany
+de-bergheim;Bergheim;3319437;1;6.4828;50.8568;6.7969;51.0546;Germany
+de-berlin;Berlin;19152974;2;13.0262;52.2906;13.7948;52.7582;Germany
+de-bielefeld;Bielefeld;8403235;1;8.3141;51.8984;8.7526;52.1682;Germany
+de-bocholt;Bocholt;2504622;1;6.4552;51.7399;6.7754;51.9377;Germany
+de-bonn;Bonn;8150360;1;6.8824;50.5995;7.3086;50.8693;Germany
+de-brandenburg-a;Brandenburg an der Havel;1620677;1;12.3878;52.3177;12.7122;52.5156;Germany
+de-braunschweig;Braunschweig;2648565;1;10.3651;52.1670;10.6884;52.3649;Germany
+de-bremen;Bremen;5663949;1;8.5826;52.9409;9.0317;53.2107;Germany
+de-bremerhaven;Bremerhaven;1513857;1;8.4090;53.4546;8.7420;53.6525;Germany
+de-celle;Celle;1514191;1;9.9175;52.5237;10.2434;52.7216;Germany
+de-chemnitz;Chemnitz;2607366;1;12.7726;50.7368;13.0859;50.9346;Germany
+de-cottbus-chose;Cottbus - Chóśebuz;1705905;1;14.1691;51.6588;14.4887;51.8566;Germany
+de-cuxhaven;Cuxhaven;688553;1;8.5313;53.7694;8.8668;53.9672;Germany
+de-darmstadt;Darmstadt;3064954;1;8.4968;49.7727;8.8038;49.9706;Germany
+de-dessau;Dessau;1324083;1;12.0855;51.7397;12.4056;51.9376;Germany
+de-detmold;Detmold;3672654;1;8.7127;51.8396;9.0336;52.0375;Germany
+de-dorsten;Dorsten;3382167;1;6.8057;51.5627;7.1246;51.7606;Germany
+de-dortmund;Dortmund;11255116;1;7.2492;51.3800;7.6828;51.6498;Germany
+de-dresden;Dresden;5824088;1;13.5237;50.9160;13.9529;51.1858;Germany
+de-duisburg;Duisburg;11778666;1;6.5488;51.2976;6.9815;51.5674;Germany
+de-duren;Düren;2650401;1;6.3365;50.7054;6.6495;50.9033;Germany
+de-dusseldorf;Düsseldorf;11041003;1;6.5639;51.0883;6.9947;51.3581;Germany
+de-emden;Emden;1175321;1;7.0427;53.2670;7.3742;53.4648;Germany
+de-erfurt;Erfurt;2199616;1;10.8782;50.8784;11.1925;51.0763;Germany
+de-erlangen;Erlangen;3447350;1;10.8552;49.4921;11.1604;49.6899;Germany
+de-eschweiler;Eschweiler;4439745;1;6.1153;50.7196;6.4284;50.9175;Germany
+de-essen;Essen;12639074;1;6.7958;51.3217;7.2288;51.5915;Germany
+de-euskirchen;Euskirchen;3565885;1;6.6312;50.5616;6.9433;50.7595;Germany
+de-flensburg;Flensburg;1540369;1;9.2657;54.6891;9.6088;54.8870;Germany
+de-frankfurt-am;Frankfurt am Main;8961885;1;8.4738;49.9806;8.8945;50.2504;Germany
+de-frankfurt-ode;Frankfurt (Oder);884768;1;14.3887;52.2482;14.7126;52.4461;Germany
+de-freiburg-im-b;Freiburg im Breisgau;4503934;1;7.7044;47.8970;8.0000;48.0948;Germany
+de-friedrichshaf;Friedrichshafen;1912412;1;9.3287;47.5580;9.6224;47.7558;Germany
+de-fulda;Fulda;2421099;1;9.5195;50.4527;9.8309;50.6505;Germany
+de-gera;Gera;1648248;1;11.9251;50.7814;12.2387;50.9792;Germany
+de-giessen;Gießen;2503264;1;8.5197;50.4883;8.8313;50.6862;Germany
+de-gorlitz;Görlitz;1146872;1;14.8308;51.0563;15.0974;51.2541;Germany
+de-gottingen;Göttingen;2843973;1;9.7733;51.4355;10.0913;51.6334;Germany
+de-gronau;Gronau;2109211;1;6.8609;52.1121;7.1838;52.3099;Germany
+de-gummersbach;Gummersbach;3393924;1;7.4075;50.9272;7.7220;51.1250;Germany
+de-hagen;Hagen;4504492;1;7.3133;51.2619;7.6301;51.4597;Germany
+de-halle-saale;Halle (Saale);2056401;1;11.8206;51.3827;12.1383;51.5805;Germany
+de-hamburg;Hamburg;11444052;1;9.6903;53.3709;10.2958;53.7306;Germany
+de-hameln;Hameln;1494154;1;9.1952;52.0050;9.5173;52.2029;Germany
+de-hamm;Hamm;2957695;1;7.6614;51.5814;7.9804;51.7793;Germany
+de-hanau;Hanau;4354104;1;8.7599;50.0353;9.0685;50.2332;Germany
+de-hannover;Hannover;6204255;1;9.5123;52.2356;9.9542;52.5054;Germany
+de-heidelberg;Heidelberg;4254436;1;8.5388;49.3088;8.8428;49.5066;Germany
+de-heidenheim-an;Heidenheim an der Brenz;1593953;1;10.0018;48.5791;10.3014;48.7769;Germany
+de-heilbronn;Heilbronn;3570178;1;9.0693;49.0410;9.3717;49.2389;Germany
+de-hildesheim;Hildesheim;1555134;1;9.7899;52.0518;10.1123;52.2497;Germany
+de-ibbenburen;Ibbenbüren;3076030;1;7.5529;52.1807;7.8763;52.3786;Germany
+de-ingolstadt;Ingolstadt;2050754;1;11.2736;48.6662;11.5738;48.8640;Germany
+de-iserlohn;Iserlohn;4038786;1;7.5443;51.2765;7.8613;51.4744;Germany
+de-jena;Jena;1947553;1;11.4330;50.8299;11.7468;51.0277;Germany
+de-kaiserslauter;Kaiserslautern;2168803;1;7.6195;49.3441;7.9237;49.5419;Germany
+de-karlsruhe;Karlsruhe;4228145;1;8.2536;48.9104;8.5552;49.1083;Germany
+de-kassel;Kassel;3343949;1;9.3417;51.2177;9.6583;51.4156;Germany
+de-kempten-allga;Kempten (Allgäu);1957753;1;10.1668;47.6278;10.4609;47.8257;Germany
+de-kiel;Kiel;2482761;1;9.9653;54.2224;10.3045;54.4203;Germany
+de-koblenz;Koblenz;3816711;1;7.4238;50.2546;7.7339;50.4525;Germany
+de-koln;Köln;16476907;1;6.6646;50.7535;7.2354;51.1132;Germany
+de-konstanz;Konstanz;1531071;1;9.0289;47.5614;9.3227;47.7593;Germany
+de-lahr-schwarzw;Lahr/Schwarzwald;3109152;1;7.7200;48.2415;8.0177;48.4393;Germany
+de-landshut;Landshut;1709365;1;12.0124;48.4307;12.3112;48.6285;Germany
+de-leipzig;Leipzig;4863861;1;12.1554;51.2047;12.5872;51.4745;Germany
+de-lingen-ems;Lingen (Ems);1211412;1;7.1630;52.4238;7.4881;52.6216;Germany
+de-lippstadt;Lippstadt;2457107;1;8.1853;51.5748;8.5043;51.7726;Germany
+de-lubeck;Lübeck;2382024;1;10.5195;53.7700;10.8551;53.9679;Germany
+de-ludenscheid;Lüdenscheid;3461718;1;7.4694;51.1208;7.7852;51.3187;Germany
+de-luneburg;Lüneburg;1719127;1;10.2501;53.1523;10.5808;53.3501;Germany
+de-magdeburg;Magdeburg;2416191;1;11.4707;52.0324;11.7930;52.2302;Germany
+de-mainz;Mainz;3622175;1;8.1262;49.8829;8.4339;50.0808;Germany
+de-mannheim;Mannheim;6907285;1;8.2593;49.3542;8.6746;49.6240;Germany
+de-marburg;Marburg;2196329;1;8.6141;50.7101;8.9272;50.9080;Germany
+de-minden;Minden;2858737;1;8.7528;52.1906;9.0763;52.3885;Germany
+de-monchengladba;Mönchengladbach;6721625;1;6.2839;51.0865;6.5995;51.2843;Germany
+de-munich;Munich;10988256;1;11.3060;47.9576;11.8450;48.3173;Germany
+de-munster;Münster;5080726;1;7.4068;51.8275;7.8446;52.0973;Germany
+de-neubrandenbur;Neubrandenburg;1385428;1;13.0945;53.4584;13.4276;53.6563;Germany
+de-neumunster;Neumünster;1268184;1;9.8160;53.9751;10.1532;54.1729;Germany
+de-neustadt-an-d;Neustadt an der Weinstraße;2294946;1;7.9870;49.2512;8.2907;49.4490;Germany
+de-nordhorn;Nordhorn;1353189;1;6.9061;52.3319;7.2306;52.5297;Germany
+de-nuremberg;Nuremberg;6086479;1;10.8700;49.3193;11.2850;49.5891;Germany
+de-offenburg;Offenburg;3161615;1;7.7957;48.3748;8.0942;48.5727;Germany
+de-oldenburg;Oldenburg;2321392;1;8.0499;53.0415;8.3797;53.2393;Germany
+de-osnabruck;Osnabrück;2570876;1;7.8881;52.1737;8.2115;52.3716;Germany
+de-paderborn;Paderborn;2876489;1;8.5947;51.6201;8.9141;51.8180;Germany
+de-passau;Passau;1567934;1;13.2817;48.4676;13.5807;48.6654;Germany
+de-pforzheim;Pforzheim;2916284;1;8.5485;48.7854;8.8494;48.9833;Germany
+de-plauen;Plauen;2188170;1;11.9823;50.3984;12.2933;50.5962;Germany
+de-recklinghause;Recklinghausen;5785613;1;7.0381;51.5149;7.3567;51.7127;Germany
+de-regensburg;Regensburg;2256480;1;11.9508;48.9162;12.2524;49.1141;Germany
+de-reutlingen;Reutlingen;3591897;1;9.0550;48.3925;9.3535;48.5904;Germany
+de-rheine;Rheine;2814469;1;7.2788;52.1862;7.6023;52.3840;Germany
+de-rosenheim;Rosenheim;2027796;1;11.9750;47.7574;12.2699;47.9553;Germany
+de-rostock;Rostock;2295488;1;11.9718;53.9898;12.3091;54.1876;Germany
+de-saarbrucken;Saarbrücken;3457940;1;6.8583;49.1337;7.1613;49.3315;Germany
+de-salzgitter;Salzgitter;2537931;1;10.2542;52.0581;10.5766;52.2560;Germany
+de-schwabisch-gm;Schwäbisch Gmünd;2847301;1;9.6479;48.7005;9.9483;48.8984;Germany
+de-schweinfurt;Schweinfurt;1961985;1;10.0677;49.9504;10.3758;50.1483;Germany
+de-schwerin;Schwerin;1136207;1;11.2463;53.5304;11.5800;53.7283;Germany
+de-siegen;Siegen;3420086;1;7.8675;50.7759;8.1811;50.9737;Germany
+de-speyer;Speyer;3570565;1;8.2793;49.2219;8.5829;49.4198;Germany
+de-stralsund;Stralsund;1007942;1;12.9122;54.2102;13.2514;54.4080;Germany
+de-stuttgart;Stuttgart;9134910;1;8.9723;48.6474;9.3817;48.9172;Germany
+de-trier;Trier;2607544;1;6.4862;49.6567;6.7925;49.8546;Germany
+de-tubingen;Tübingen;3218513;1;8.9029;48.4237;9.2016;48.6216;Germany
+de-ulm;Ulm;2398995;1;9.8426;48.2995;10.1405;48.4973;Germany
+de-universitats;Universitäts- und Hansestadt Greifswald;1072905;1;13.2338;53.9901;13.5711;54.1880;Germany
+de-unna;Unna;4889879;1;7.5307;51.4390;7.8487;51.6369;Germany
+de-villingen-sch;Villingen-Schwenningen;2104614;1;8.3456;47.9633;8.6416;48.1612;Germany
+de-weimar;Weimar;1567718;1;11.1719;50.8814;11.4862;51.0792;Germany
+de-wesel;Wesel;2945767;1;6.4609;51.5680;6.7799;51.7658;Germany
+de-wetzlar;Wetzlar;2608260;1;8.3492;50.4622;8.6607;50.6600;Germany
+de-wiesbaden;Wiesbaden;3635473;1;8.0902;49.9871;8.3985;50.1849;Germany
+de-wilhelmshaven;Wilhelmshaven;1248832;1;7.9375;53.4487;8.2704;53.6465;Germany
+de-wolfsburg;Wolfsburg;1825820;1;10.6193;52.3256;10.9437;52.5234;Germany
+de-worms;Worms;2710059;1;8.2064;49.5339;8.5119;49.7317;Germany
+de-wuppertal;Wuppertal;10744020;1;6.9326;51.1214;7.3637;51.3912;Germany
+de-wurzburg;Würzburg;2322260;1;9.7980;49.6950;10.1044;49.8928;Germany
+de-zwickau;Zwickau;2165860;1;12.3321;50.6283;12.6447;50.8262;Germany
