@@ -245,3 +245,8 @@ sk-presov;Prešov;1690832;1;21.0847;48.9003;21.3863;49.0982;Slovakia
 sk-trencin;Trenčín;1641235;1;17.8939;48.7956;18.1948;48.9934;Slovakia
 sk-trnava;Trnava;1322439;1;17.4371;48.2788;17.7350;48.4767;Slovakia
 sk-zilina;Žilina;2005459;1;18.5879;49.1242;18.8909;49.3221;Slovakia
+ie-cork;Cork;2703243;1;-8.6309;51.7990;-8.3103;51.9969;Ireland
+ie-dublin;Dublin;9656436;1;-6.5501;53.1532;-5.9984;53.5129;Ireland
+ie-galway;Galway;1088944;1;-9.2164;53.1735;-8.8855;53.3714;Ireland
+ie-limerick;Limerick;1249162;1;-8.7862;52.5658;-8.4600;52.7636;Ireland
+ie-waterford;Waterford;1033590;1;-7.2735;52.1594;-6.9503;52.3573;Ireland
