@@ -605,3 +605,93 @@ it-viareggio;Viareggio;1966721;1;10.1130;43.7680;10.3874;43.9659;Italy
 it-vicenza;Vicenza;2996062;1;11.4063;45.4478;11.6887;45.6456;Italy
 it-vigevano;Vigevano;1648650;1;8.7137;45.2151;8.9950;45.4130;Italy
 it-vittoria;Vittoria;585313;1;14.4041;36.8526;14.6517;37.0504;Italy
+es-a-coruna;A Coruña;1724877;1;-8.5321;43.2724;-8.2599;43.4703;Spain
+es-albacete;Albacete;601914;1;-1.9837;38.8953;-1.7292;39.0932;Spain
+es-alcala-de-hen;Alcalá de Henares;1236726;1;-3.4900;40.3831;-3.2299;40.5810;Spain
+es-alcoi-alcoy;Alcoi / Alcoy;1106513;1;-0.6011;38.6065;-0.3476;38.8044;Spain
+es-algeciras;Algeciras;956601;1;-5.5730;36.0343;-5.3280;36.2322;Spain
+es-alicante;Alicante;1640090;1;-0.6535;38.2103;-0.3095;38.4801;Spain
+es-almeria;Almería;1002079;1;-2.5833;36.7392;-2.3361;36.9371;Spain
+es-aranjuez;Aranjuez;719386;1;-3.7317;39.9322;-3.4733;40.1300;Spain
+es-avila;Ávila;473361;1;-4.8299;40.5583;-4.5691;40.7562;Spain
+es-aviles;Avilés;659070;1;-6.0613;43.4558;-5.7883;43.6537;Spain
+es-badajoz;Badajoz;668461;1;-7.0977;38.7790;-6.8435;38.9768;Spain
+es-barcelona;Barcelona;8838869;1;1.9193;41.2089;2.3987;41.5686;Spain
+es-benidorm;Benidorm;1073750;1;-0.2574;38.4392;-0.0045;38.6371;Spain
+es-bilbao;Bilbao;3839562;1;-3.1105;43.1278;-2.7400;43.3976;Spain
+es-burgos;Burgos;1488526;1;-3.8357;42.2421;-3.5680;42.4400;Spain
+es-caceres;Cáceres;541728;1;-6.5004;39.3776;-6.2441;39.5754;Spain
+es-cadiz;Cádiz;819295;1;-6.4122;36.4278;-6.1660;36.6256;Spain
+es-campina;Campiña;249828;1;-3.1066;38.1200;-2.8548;38.3179;Spain
+es-cartagena;Cartagena;727599;1;-1.1088;37.5030;-0.8591;37.7009;Spain
+es-castello-de-l;Castelló de la Plana / Castellón de la;1112800;1;-0.1785;39.8867;0.0798;40.0846;Spain
+es-ceuta;Ceuta;140736;1;-5.4425;35.7903;-5.1983;35.9881;Spain
+es-chiclana-de-l;Chiclana de la Frontera;703047;1;-6.2666;36.3208;-6.0207;36.5187;Spain
+es-ciudad-real;Ciudad Real;348865;1;-4.0563;38.8873;-3.8018;39.0852;Spain
+es-cordoba;Córdoba;859923;1;-4.9437;37.7567;-4.6018;38.0264;Spain
+es-cuenca;Cuenca;537481;1;-2.2626;39.9677;-2.0041;40.1656;Spain
+es-donostia-san;Donostia / San Sebastián;1547251;1;-2.1109;43.2139;-1.8390;43.4118;Spain
+es-el-ejido;El Ejido;1051522;1;-2.9381;36.6774;-2.6911;36.8752;Spain
+es-elche;Elche;1428095;1;-0.8271;38.1633;-0.5751;38.3611;Spain
+es-elda;Elda;872555;1;-0.9179;38.3789;-0.6652;38.5768;Spain
+es-estepona;Estepona;559703;1;-5.2688;36.3287;-5.0229;36.5266;Spain
+es-ferrol;Ferrol;1347079;1;-8.3693;43.3856;-8.0966;43.5834;Spain
+es-gandia;Gandia;1436114;1;-0.3106;38.8677;-0.0561;39.0656;Spain
+es-gasteiz-vitor;Gasteiz / Vitoria;1871721;1;-2.8076;42.7511;-2.5378;42.9489;Spain
+es-gijon-xixon;Gijón / Xixón;1218897;1;-5.7980;43.4368;-5.5251;43.6347;Spain
+es-girona;Girona;1466621;1;2.6919;41.8842;2.9580;42.0820;Spain
+es-granada;Granada;3578290;1;-3.7308;37.0892;-3.4825;37.2871;Spain
+es-granollers;Granollers;2198452;1;2.1554;41.5090;2.4200;41.7069;Spain
+es-guadalajara;Guadalajara;679087;1;-3.2922;40.5297;-3.0315;40.7275;Spain
+es-huelva;Huelva;523324;1;-7.0643;37.1675;-6.8157;37.3653;Spain
+es-huesca;Huesca;1366612;1;-0.5421;42.0372;-0.2753;42.2351;Spain
+es-irun;Irun;1537650;1;-1.9254;43.2401;-1.6534;43.4380;Spain
+es-jaen;Jaén;466662;1;-3.9154;37.6703;-3.6651;37.8681;Spain
+es-jerez-de-la-f;Jerez de la Frontera;966216;1;-6.2594;36.5875;-6.0127;36.7854;Spain
+es-leon;León;794624;1;-5.7047;42.5011;-5.4359;42.6990;Spain
+es-linares;Linares;407036;1;-3.7617;37.9963;-3.5103;38.1941;Spain
+es-lleida;Lleida;1278600;1;0.4899;41.5178;0.7545;41.7157;Spain
+es-logrono;Logroño;987487;1;-2.5852;42.3672;-2.3171;42.5651;Spain
+es-lorca;Lorca;707630;1;-1.8267;37.5723;-1.5767;37.7701;Spain
+es-lugo;Lugo;832805;1;-7.6913;42.9110;-7.4207;43.1088;Spain
+es-madrid;Madrid;11559130;1;-4.0097;40.1827;-3.3955;40.6503;Spain
+es-malaga;Málaga;3205648;1;-4.5886;36.5853;-4.2521;36.8551;Spain
+es-manresa;Manresa;2163941;1;1.6914;41.6292;1.9565;41.8271;Spain
+es-marbella;Marbella;713424;1;-5.0089;36.4165;-4.7627;36.6144;Spain
+es-mataro;Mataró;1618824;1;2.3123;41.4432;2.5767;41.6410;Spain
+es-melilla;Melilla;168609;1;-3.0595;35.2191;-2.8171;35.3926;Spain
+es-merida;Mérida;428547;1;-6.4701;38.8191;-6.2158;39.0169;Spain
+es-mijas;Mijas;1380977;1;-4.7605;36.4968;-4.5141;36.6947;Spain
+es-motril;Motril;1683684;1;-3.6414;36.6517;-3.3944;36.8496;Spain
+es-murcia;Murcia;2476896;1;-1.3012;37.8521;-0.9589;38.1219;Spain
+es-orihuela;Orihuela;1479606;1;-1.0697;37.9859;-0.8183;38.1838;Spain
+es-ourense;Ourense;817300;1;-7.9979;42.2378;-7.7302;42.4356;Spain
+es-oviedo-uvieu;Oviedo / Uviéu;1336546;1;-5.9808;43.2614;-5.7087;43.4592;Spain
+es-palencia;Palencia;579154;1;-4.6572;41.9106;-4.3909;42.1085;Spain
+es-palma;Palma;2261581;1;2.4752;39.4345;2.8252;39.7043;Spain
+es-pamplona-irun;Pamplona / Iruña;1431684;1;-1.7781;42.7179;-1.5084;42.9158;Spain
+es-ponferrada;Ponferrada;931374;1;-6.7305;42.4477;-6.4619;42.6456;Spain
+es-pontevedra;Pontevedra;988375;1;-8.7784;42.3321;-8.5103;42.5299;Spain
+es-puertollano;Puertollano;452693;1;-4.2341;38.5882;-3.9806;38.7860;Spain
+es-reus;Reus;1484005;1;0.9755;41.0572;1.2383;41.2550;Spain
+es-roquetas-de-m;Roquetas de Mar;1071221;1;-2.7382;36.6653;-2.4913;36.8631;Spain
+es-sagunt-sagunt;Sagunt / Sagunto;946138;1;-0.3952;39.5844;-0.1381;39.7823;Spain
+es-salamanca;Salamanca;1205341;1;-5.7949;40.8699;-5.5329;41.0677;Spain
+es-sanlucar-de-b;Sanlúcar de Barrameda;426461;1;-6.4750;36.6792;-6.2280;36.8770;Spain
+es-santander;Santander;1384288;1;-3.9412;43.3670;-3.6686;43.5648;Spain
+es-santiago-de-c;Santiago de Compostela;1268546;1;-8.6807;42.7816;-8.4107;42.9794;Spain
+es-segovia;Segovia;911752;1;-4.2494;40.8492;-3.9874;41.0470;Spain
+es-sevilla;Sevilla;2455189;1;-6.1429;37.2479;-5.8034;37.5177;Spain
+es-talavera-de-l;Talavera de la Reina;471158;1;-4.9598;39.8646;-4.7017;40.0624;Spain
+es-tarragona;Tarragona;1068243;1;1.1141;41.0201;1.3767;41.2180;Spain
+es-toledo;Toledo;689121;1;-4.1515;39.7592;-3.8938;39.9570;Spain
+es-torrelavega;Torrelavega;977906;1;-4.1839;43.2505;-3.9118;43.4484;Spain
+es-torrevieja;Torrevieja;1959530;1;-0.8077;37.8798;-0.5567;38.0776;Spain
+es-utrera;Utrera;292144;1;-5.9051;37.0862;-5.6568;37.2841;Spain
+es-valencia;València;4927912;1;-0.6127;39.2941;-0.1467;39.6538;Spain
+es-valladolid;Valladolid;1466845;1;-4.9041;41.5205;-4.5430;41.7903;Spain
+es-velez-malaga;Vélez-Málaga;1206106;1;-4.2262;36.6821;-3.9792;36.8800;Spain
+es-vigo;Vigo;1635366;1;-8.8562;42.1339;-8.5890;42.3317;Spain
+es-vilanova-i-la;Vilanova i la Geltrú;1870959;1;1.5936;41.1250;1.8566;41.3228;Spain
+es-zamora;Zamora;456377;1;-5.8767;41.4074;-5.6125;41.6053;Spain
+es-zaragoza;Zaragoza;1667762;1;-1.0579;41.5212;-0.6968;41.7910;Spain
