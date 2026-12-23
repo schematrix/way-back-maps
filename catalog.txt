@@ -222,3 +222,17 @@ dk-odense;Odense;2814980;1;10.2141;55.2970;10.5625;55.4949;Denmark
 dk-randers;Randers;1414213;1;9.8574;56.3618;10.2154;56.5596;Denmark
 dk-roskilde;Roskilde;2333231;1;11.9051;55.5426;12.2556;55.7404;Denmark
 dk-vejle;Vejle;1909681;1;9.3601;55.6103;9.7113;55.8082;Denmark
+pt-algueirao-mem;Algueirão-Mem Martins;5661285;1;-9.4706;38.6987;-9.2168;38.8966;Portugal
+pt-aveiro;Aveiro;1010045;1;-8.7768;40.5468;-8.5161;40.7447;Portugal
+pt-braga;Braga;1778364;1;-8.5553;41.4525;-8.2909;41.6503;Portugal
+pt-coimbra;Coimbra;1225843;1;-8.5495;40.1079;-8.2904;40.3058;Portugal
+pt-evora;Évora;607918;1;-8.0306;38.4669;-7.7775;38.6648;Portugal
+pt-faro;Faro;752705;1;-8.0511;36.9198;-7.8033;37.1176;Portugal
+pt-felgueiras;Felgueiras;1207841;1;-8.3258;41.2691;-8.0621;41.4670;Portugal
+pt-funchal;Funchal;1594541;1;-17.0430;32.5668;-16.8080;32.7646;Portugal
+pt-leiria;Leiria;1216754;1;-8.9357;39.6447;-8.6784;39.8425;Portugal
+pt-lisboa;Lisboa;7042723;1;-9.3227;38.5902;-8.9769;38.8600;Portugal
+pt-monsanto;Monsanto;530631;1;-8.8399;39.3631;-8.5837;39.5610;Portugal
+pt-porto;Porto;4135726;1;-8.7423;41.0496;-8.4796;41.2474;Portugal
+pt-setubal;Setúbal;1081211;1;-9.0146;38.4255;-8.7618;38.6233;Portugal
+pt-viseu;Viseu;1139100;1;-8.0395;40.5627;-7.7786;40.7606;Portugal
