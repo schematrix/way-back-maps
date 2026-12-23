@@ -210,3 +210,15 @@ ch-luzern;Luzern;2411678;1;8.1612;46.9516;8.4515;47.1494;Switzerland
 ch-sankt-gallen;Sankt Gallen;2551400;1;9.2286;47.3250;9.5210;47.5228;Switzerland
 ch-winterthur;Winterthur;3266876;1;8.5777;47.4067;8.8706;47.6046;Switzerland
 ch-zurich;Zürich;7570520;1;8.3508;47.2318;8.7492;47.5016;Switzerland
+dk-aalborg;Aalborg;2162317;1;9.7368;56.9491;10.1006;57.1469;Denmark
+dk-arhus;Århus;3141620;1;10.0331;56.0578;10.3884;56.2557;Denmark
+dk-copenhagen;Copenhagen;8673425;1;12.2466;55.4961;12.8845;55.8558;Denmark
+dk-esbjerg;Esbjerg;1273594;1;8.2774;55.3714;8.6264;55.5692;Denmark
+dk-herning;Herning;1343870;1;8.7991;56.0372;9.1541;56.2351;Denmark
+dk-horsens;Horsens;1660996;1;9.6741;55.7617;10.0266;55.9596;Denmark
+dk-klinteby-frih;Klinteby Frihed;1126196;1;11.4227;55.0981;11.7693;55.2960;Denmark
+dk-kolding;Kolding;1914566;1;9.2976;55.3915;9.6468;55.5893;Denmark
+dk-odense;Odense;2814980;1;10.2141;55.2970;10.5625;55.4949;Denmark
+dk-randers;Randers;1414213;1;9.8574;56.3618;10.2154;56.5596;Denmark
+dk-roskilde;Roskilde;2333231;1;11.9051;55.5426;12.2556;55.7404;Denmark
+dk-vejle;Vejle;1909681;1;9.3601;55.6103;9.7113;55.8082;Denmark
