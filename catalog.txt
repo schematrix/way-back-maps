@@ -9,7 +9,7 @@ tr-aksaray;Aksaray;283228;1;33.8533;38.2377;34.1974;38.5074;Türkiye
 tr-akcapinar;Akçapınar;110182;1;38.8151;38.8484;39.0695;39.0462;Türkiye
 tr-aksehir;Akşehir;152680;1;31.2902;38.2586;31.5425;38.4564;Türkiye
 tr-alanya;Alanya;610518;1;31.8319;36.4089;32.1677;36.6786;Türkiye
-fr-alsace;Alsace;31458814;2;6.8113;47.3946;8.3918;49.2375
+fr-alsace;Alsace;31458814;2;6.8113;47.3946;8.3918;49.2375;France
 tr-amasya;Amasya;334886;1;35.7027;40.5544;35.9634;40.7523;Türkiye
 tr-anamur;Anamur;213834;1;32.7145;35.9762;32.9593;36.1740;Türkiye
 ad;Andorra;154192;1;1.4089;42.3456;1.8165;42.6943
@@ -58,7 +58,7 @@ tr-erzurum;Erzurum;277669;1;41.1011;39.7737;41.4528;40.0435;Türkiye
 tr-eskisehir;Eskişehir;1514693;1;30.2865;39.5968;30.7546;39.9565;Türkiye
 tr-fatsa;Fatsa;374155;1;37.3686;40.9299;37.6309;41.1278;Türkiye
 tr-fethiye;Fethiye;554451;1;29.0043;36.5415;29.2509;36.7393;Türkiye
-de-frankfurt;Frankfurt Rhein-Main;13587950;1;8.3456;49.9004;9.1267;50.4632
+de-frankfurt;Frankfurt Rhein-Main;13587950;1;8.3456;49.9004;9.1267;50.4632;Germany
 tr-gaziantep;Gaziantep;3668444;1;37.0895;36.8256;37.6755;37.2933;Türkiye
 tr-gebze;Gebze;1354358;1;29.3000;40.7038;29.5614;40.9017;Türkiye
 tr-gemlik;Gemlik;466042;1;29.0297;40.3320;29.2896;40.5299;Türkiye
