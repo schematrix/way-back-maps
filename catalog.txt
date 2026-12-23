@@ -200,3 +200,13 @@ be-roeselare;Roeselare;4818380;1;2.9657;50.8476;3.2797;51.0455;Belgium
 be-sint-niklaas;Sint-Niklaas;4910776;1;3.9860;51.0662;4.3014;51.2640;Belgium
 be-tournai;Tournai;2598708;1;3.2334;50.5082;3.5452;50.7061;Belgium
 be-verviers;Verviers;3731056;1;5.7066;50.4901;6.0182;50.6880;Belgium
+ch-basel;Basel;3196705;1;7.4267;47.4595;7.7199;47.6573;Switzerland
+ch-bern;Bern;2818284;1;7.3025;46.8492;7.5923;47.0470;Switzerland
+ch-biel-bienne;Biel/Bienne;1854066;1;7.1007;47.0382;7.3915;47.2361;Switzerland
+ch-geneve;Genève;3304822;1;6.0028;46.1033;6.2886;46.3011;Switzerland
+ch-lausanne;Lausanne;1910820;1;6.4891;46.4171;6.7766;46.6149;Switzerland
+ch-lugano;Lugano;1941673;1;8.8176;45.9112;9.1025;46.1090;Switzerland
+ch-luzern;Luzern;2411678;1;8.1612;46.9516;8.4515;47.1494;Switzerland
+ch-sankt-gallen;Sankt Gallen;2551400;1;9.2286;47.3250;9.5210;47.5228;Switzerland
+ch-winterthur;Winterthur;3266876;1;8.5777;47.4067;8.8706;47.6046;Switzerland
+ch-zurich;Zürich;7570520;1;8.3508;47.2318;8.7492;47.5016;Switzerland
